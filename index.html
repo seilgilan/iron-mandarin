@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Iron Man</title>
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 20px;
+    }
+    a, h1, h2, h3, caption {
+      color: gold;
+    }
+    nav ul {
+      padding: 0;
+      list-style: none;
+    }
+    li {
+      margin: 5px;
+    }
+    nav li {
+      display: inline-block;
+      border: 2px solid gold;
+      border-radius: 50%;
+      padding: 10px 14px;
+    }
+    nav li a {
+      text-decoration: none;
+      font-weight: bold;
+    }
+    table {
+      margin: auto;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid gold;
+      padding: 8px 14px;
+    }
+    ul, ol {
+      display: inline-block;
+      text-align: left;
+    }
+    img {
+      border: 2px solid gold;
+      border-radius: 8px;
+      margin: 10px;
+    }
+    .sound-link {
+      display: inline-block;
+      background-color: gold;
+      color: black;
+      padding: 8px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body id="home">
+
+  <p align="right">
+    <input id="search" placeholder="Section name...">
+    <button onclick="find()">Search</button>
+  </p>
+
+  <h1>Iron Man</h1>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#early-life">Early Life</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#iron-man">Iron Man</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#facts">Facts</a></li>
+    </ul>
+  </nav>
+
+  <iframe width="360" height="215" src="https://www.youtube.com/embed/8ugaeA-nMTc" title="Iron Man Trailer" allowfullscreen></iframe>
+  <br>
+
+  <img src="https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg" width="300" alt="Iron Man poster">
+
+  <p align="left">
+    <a class="sound-link" href="https://www.101soundboards.com/sounds/13159470-i-am-iron-man" target="_blank">Audio: I am Iron Man</a>
+  </p>
+
+  <h2 id="about">About</h2>
+  <p>His name is <strong>Tony Stark</strong>. He is an inventor. Iron Man appeared in comics in <mark>1963</mark>.</p>
+
+  <h2 id="early-life">Early Life</h2>
+  <h3>Childhood</h3>
+  <p>Tony was a <em>very smart</em> child. He loved to build machines.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Robert_Downey_Jr_2014_Comic_Con_%28cropped%29.jpg/440px-Robert_Downey_Jr_2014_Comic_Con_%28cropped%29.jpg" width="300" alt="Tony Stark childhood">
+
+  <h2 id="career">Career</h2>
+  <table>
+    <caption>Famous Movies</caption>
+    <tr><th>Movie</th><th>Year</th><th>Role</th></tr>
+    <tr><td>Iron Man</td><td>2008</td><td>Main hero</td></tr>
+    <tr><td>The Avengers</td><td>2012</td><td>Team member</td></tr>
+    <tr><td>Avengers: Endgame</td><td>2019</td><td>Saves the world</td></tr>
+  </table>
+
+  <h2 id="iron-man">Iron Man (2008)</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/en/4/47/Iron_Man_%28circa_2018%29.png" width="230" alt="Iron Man suit">
+  <br>
+  <ol>
+    <li>Tony is captured.</li>
+    <li>He builds a suit and escapes.</li>
+    <li>He becomes Iron Man.</li>
+  </ol>
+  <p>Critic Roger Ebert wrote about <q>Robert Downey Jr. who powers the lift-off</q>.</p>
+
+  <h2 id="awards">Awards</h2>
+  <p>The movie had two Oscar nominations: Visual Effects and Sound Editing.</p>
+
+  <h2 id="facts">Facts</h2>
+  <ul>
+    <li>Tony built his first suit in a cave.</li>
+    <li>The light in his chest is the arc reactor.</li>
+    <li>His computer helper is J.A.R.V.I.S.</li>
+    <li>He is one of the first Avengers.</li>
+    <li>Robert Downey Jr. played him.</li>
+  </ul>
+
+  <p><a href="https://www.imdb.com/title/tt0371746/" target="_blank">IMDb</a></p>
+  <p><a href="https://www.marvel.com/" target="_blank">Marvel</a></p>
+  <p><a href="#home">Back to Home</a></p>
+  <p><small>School project</small></p>
+
+  <script>
+    function find() {
+      var word = document.getElementById("search").value.trim().toLowerCase().replaceAll(" ", "-");
+      var target = document.getElementById(word);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+      } else {
+        alert("Section not found");
+      }
+    }
+  </script>
+</body>
+</html>
